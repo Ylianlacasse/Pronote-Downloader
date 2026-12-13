@@ -1,0 +1,4 @@
+pronotepy>=2.15
+opencv-python-headless>=4.8
+numpy
+requests
